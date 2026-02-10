@@ -1,0 +1,119 @@
+import React from "react";
+import { BrandColors } from "./components/design-system/BrandColors";
+import { Typography } from "./components/design-system/Typography";
+import { NavigationBar } from "./components/design-system/NavigationBar";
+import { TabBar } from "./components/design-system/TabBar";
+import { IconLibrary } from "./components/design-system/IconLibrary";
+import { VehicleCards } from "./components/design-system/VehicleCards";
+import { ListView } from "./components/design-system/ListView";
+import { Buttons } from "./components/design-system/Buttons";
+import { SpacingScale } from "./components/design-system/SpacingScale";
+import { ElevationShadows } from "./components/design-system/ElevationShadows";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-[#F8F9FB]">
+      {/* Header */}
+      <div className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div className="max-w-[960px] mx-auto px-8 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 rounded-lg bg-[#2B3A67] flex items-center justify-center">
+              <span className="text-white text-[14px]" style={{ fontWeight: 700 }}>
+                C
+              </span>
+            </div>
+            <div>
+              <h1 className="text-[16px] text-gray-900" style={{ fontWeight: 700 }}>
+                Cartist Design System
+              </h1>
+              <p className="text-[11px] text-gray-400">v1.0 — Component Library</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="text-[11px] text-gray-400 bg-gray-100 px-2.5 py-1 rounded-full">
+              Last updated: Feb 2026
+            </span>
+          </div>
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="max-w-[960px] mx-auto px-8 py-10 space-y-12">
+        {/* Brand Colors */}
+        <section>
+          <BrandColors />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Typography */}
+        <section>
+          <Typography />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Navigation Bar */}
+        <section>
+          <NavigationBar />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Tab Bar */}
+        <section>
+          <TabBar />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Icon Library */}
+        <section>
+          <IconLibrary />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Vehicle Cards */}
+        <section>
+          <VehicleCards />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* List View */}
+        <section>
+          <ListView />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Buttons */}
+        <section>
+          <Buttons />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Spacing Scale */}
+        <section>
+          <SpacingScale />
+        </section>
+
+        <div className="h-px bg-gray-200" />
+
+        {/* Elevation & Shadows */}
+        <section>
+          <ElevationShadows />
+        </section>
+
+        {/* Footer */}
+        <footer className="text-center py-8 border-t border-gray-200">
+          <p className="text-[12px] text-gray-400">
+            Cartist Design System — Built for consistency, crafted for scale.
+          </p>
+        </footer>
+      </div>
+    </div>
+  );
+}
